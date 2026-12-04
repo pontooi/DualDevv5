@@ -3,7 +3,7 @@
 Plataforma educacional interativa para aprender programação na prática diretamente no navegador, com 5 trilhas (100 exercícios guiados), editor inteligente com auto-tab, Playground Livre com visualização web ao vivo, telemetria local (JSON) e conformidade com a LGPD (Política de Privacidade e gerenciamento de cookies).
 
 ## Link público do projeto
-https://pontooi.github.io/DualDev/
+https://pontooi.github.io/DualDevv5/
 
 ## Trilhas de Aprendizagem
 - **Java:** Fundamentos, métodos, estruturas de repetição, arrays e classes (20 lições).
@@ -35,3 +35,4 @@ https://github.com/Pontooi/DualDev
 
 ## Entrega
 Enviar o link deste repositório no relatório:
+https://github.com/pontooi/DualDevv5/
